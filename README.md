@@ -1,6 +1,5 @@
 # Freight Rate Prediction Challenge
 
-See `Freight_Rate_ML_Assessment.pdf` for the assessment instructions.
 
 ## What to do
 
